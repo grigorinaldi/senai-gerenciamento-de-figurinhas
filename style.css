@@ -1,0 +1,256 @@
+body {
+    background-image: url('./imagens/fundofifa.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+header {
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    box-sizing: border-box;
+}
+
+.logo-fifa {
+    width: 250px;
+    height: 120px;
+    transition: 0.3s;
+}
+
+.logo-fifa:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.menu-direita {
+    margin-right: 50px;
+}
+
+.menu-principal {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu-principal a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: larger;
+    background: #db0007;
+    padding: 12px 25px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.menu-principal a:hover {
+    background-color: #b30005;
+}
+
+form {
+    background-color: rgba(0, 0, 0, 0.9);
+    width: 350px;
+    padding: 30px;
+    margin-top: 50px;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+form label {
+    color: white;
+    font-weight: bold;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+input[type="file"] {
+    color: white;
+}
+
+form button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #db0007;
+    color: white;
+    font-size: larger;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #b30005;
+}
+
+.mensagem-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.mensagem-card {
+    width: 350px;
+    padding: 30px;
+    background: rgba(0, 0, 0, 0.9);
+    border: 2px solid #db0007;
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+}
+
+.sucesso {
+    color: #27ae60;
+}
+
+.erro {
+    color: #db0007;
+}
+
+.link-voltar {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.btn-album,
+.btn-excluir,
+.btn-editar {
+    display: block;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-album,
+.btn-excluir {
+    background-color: #db0007;
+}
+
+.btn-album:hover,
+.btn-excluir:hover {
+    background-color: #a00005;
+}
+
+.btn-editar {
+    background-color: #0066cc;
+}
+
+.btn-editar:hover {
+    background-color: #004999;
+}
+
+.titulo-album,
+.contador-album {
+    color: white;
+    background: rgba(0, 0, 0, 1);
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.contador-album {
+    border: 2px solid #db0007;
+}
+
+.album-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+.card-figurinha {
+    width: 220px;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.95);
+    border-radius: 15px;
+    color: white;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card-figurinha:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 15px rgba(219, 0, 7, 0.7);
+}
+
+.foto-jogador,
+.foto-preview-editar {
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.foto-jogador {
+    width: 180px;
+    height: 180px;
+}
+
+.foto-preview-editar {
+    width: 160px;
+    height: 160px;
+    border: 2px solid white;
+    display: block;
+    margin: 10px auto 20px auto;
+}
+
+.nome-jogador {
+    color: #db0007;
+    font-size: 20px;
+    margin: 15px 0 12px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.info-item {
+    background: rgba(255, 255, 255, 0.10);
+    padding: 8px 5px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.info-item span {
+    display: block;
+    margin-bottom: 4px;
+    color: #bbbbbb;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.info-item strong {
+    color: white;
+    font-size: 13px;
+}
